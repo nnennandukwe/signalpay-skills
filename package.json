@@ -1,0 +1,9 @@
+{
+  "name": "signalpay-skills",
+  "version": "0.1.0",
+  "description": "Review standards for SignalPay engineering workflows.",
+  "type": "module",
+  "scripts": {
+    "test": "node --test"
+  }
+}
