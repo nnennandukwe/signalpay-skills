@@ -7,6 +7,7 @@ The standards in this repository describe how payment, API, schema, and pipeline
 ## Standards
 
 - Payment idempotency for capture, refund, and settlement paths.
+- Capture retry safety for idempotency, status transitions, and duplicate settlement events.
 - API compatibility for service and frontend consumers.
 - Schema migration safety for event and data contracts.
 - Pipeline contract stability for shared workflow outputs and artifacts.

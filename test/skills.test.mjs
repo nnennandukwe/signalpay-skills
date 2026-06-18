@@ -4,6 +4,7 @@ import test from "node:test";
 
 const expectedSkills = [
   "payment-idempotency",
+  "capture-retry-safety",
   "api-compatibility",
   "schema-migration",
   "pipeline-contract"
