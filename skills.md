@@ -5,6 +5,7 @@ This repository contains reusable engineering review standards for SignalPay ser
 Current standards:
 
 - `payment-idempotency`: retry safety for money-movement paths
+- `capture-retry-safety`: capture retry guards, duplicate settlement prevention, and status-transition safety
 - `api-compatibility`: consumer-safe API contract changes
 - `schema-migration`: staged event and data contract migrations
 - `pipeline-contract`: shared workflow and artifact interfaces
